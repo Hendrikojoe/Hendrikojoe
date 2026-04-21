@@ -5,19 +5,21 @@
 # 👋 Hi, I'm Hendriko Kristian Saputra
 
 🎮 Aspiring Game Developer
-🧠 Learning Game Development with Godot
+🧠 Currently learning Godot Engine
 🎨 Practicing Pixel Art
+🚀 Interested in learning multiple Game Engines
 💻 Software Engineering Student (RPL)
 
 ---
 
 ## 🚀 About Me
 
-* 🎯 Want to become a Game Developer
-* 🌱 Currently learning Godot Engine & GDScript
+* 🎯 Goal: Become a Game Developer
+* 🌱 Currently learning: Godot & GDScript
+* 🎮 Want to learn other game engines (Unity, Unreal, etc.)
 * 🎨 Learning Pixel Art for game assets
 * 🕹 Interested in Indie Game Development
-* ⚡ Making small game prototypes
+* ⚡ Building small game prototypes
 
 ---
 
@@ -26,16 +28,16 @@
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge\&logo=godot-engine\&logoColor=white)
 ![GDScript](https://img.shields.io/badge/GDScript-2d2d2d?style=for-the-badge\&logo=godot-engine\&logoColor=white)
 ![PixelArt](https://img.shields.io/badge/Pixel%20Art-ff69b4?style=for-the-badge)
-![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge)
 
 ---
 
-## 🎮 Current Focus
+## 🎮 Learning Roadmap
 
-* Learning Godot 2D Game Development
-* Making small indie games
-* Practicing pixel animation
-* Studying game mechanics
+* 🎯 Godot Engine (Main Focus)
+* 🔜 Unity Engine
+* 🔜 Unreal Engine
+* 🔜 GameMaker
+* 🔜 Pixel Art Animation
 
 ---
 
@@ -55,11 +57,11 @@
 
 * 🎮 Create first playable game
 * 🎨 Upload pixel art assets
-* 🧠 Master Godot basics
+* 🧠 Learn multiple game engines
 * 🚀 Publish game to itch.io
 
 ---
 
 ## 🎨 Fun Fact
 
-I enjoy creating games and drawing pixel characters while learning how game engines work.
+I enjoy making games, learning game engines, and drawing pixel characters.
