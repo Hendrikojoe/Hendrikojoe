@@ -1,47 +1,140 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=180&section=header&text=Hendriko%20Kristian%20Saputra&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Game%20Developer%20in%20Training&descAlignY=60" />
+ <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:071A36,50:0759DC,100:38BDF8&text=HENDRIKO%20KRISTIAN&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=GAME%20DEVELOPER%20IN%20PROGRESS%20%7C%20PIXEL%20ART%20ENTHUSIAST&descSize=12&descAlignY=58&animation=fadeIn" width="100%" />
+
+<br/>
+
+### `> Hello, World!` 👋
+
+**Aspiring Game Developer · Software Engineering Student · Pixel Artist**
+
+*Learning to build games, one prototype at a time.*
+
+<br/>
+
+<a href="https://github.com/Hendrikojoe">
+  <img src="https://img.shields.io/badge/GitHub-Hendrikojoe-0D1117?style=flat-square&logo=github&logoColor=white" />
+</a>
+<img src="https://img.shields.io/badge/Focus-Game%20Development-0759DC?style=flat-square" />
+<img src="https://img.shields.io/badge/Currently%20Learning-Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white" />
+
+</div>
+
+---
+
+## `01 / ABOUT ME`
+
+Hi! I'm **Hendriko Kristian Saputra**, a Software Engineering (RPL) student with a growing interest in game development.
+
+I enjoy experimenting with game mechanics, building small prototypes, and creating pixel art assets. My current focus is learning **Godot Engine and GDScript**, while gradually exploring other game development tools.
+
+My goal is to turn creative ideas into playable experiences.
+
+- 🎮 Interested in indie game development and game design.
+- 🕹 Currently focusing on Godot Engine and GDScript.
+- 🎨 Practicing pixel art and game asset creation.
+- 💻 Background in software engineering and web development.
+- 🚀 Exploring different game engines and development workflows.
+
+## `02 / TECH STACK`
+
+**Game Development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=godot,unity,cs,cpp&theme=dark" />
 </p>
 
-Halo. Saya Hendriko, siswa RPL yang sedang belajar membuat game. Fokus sekarang di Godot Engine dan pixel art, dengan rencana mencoba engine lain setelah dasar-dasarnya kuat.
+**Programming & Development**
 
----
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,php,python,mysql,git,github,vscode&theme=dark" />
+</p>
 
-### Sekarang
+**Creative Tools**
 
-- **Engine**: Godot 4 + GDScript
-- **Seni**: Pixel art untuk aset game (karakter, tileset)
-- **Target terdekat**: menyelesaikan satu prototype game yang bisa dimainkan
+<p>
+<img src="https://skillicons.dev/icons?i=blender,figma&theme=dark" />
+</p>
 
-### Berikutnya
+## `03 / CURRENT FOCUS`
 
-- Unity dan Unreal Engine setelah Godot terasa nyaman
-- Animasi pixel art
-- Publikasi ke itch.io
+<table>
+<tr>
+<td width="50%">
 
----
+### 🎮 Game Development
 
-### Tools
+- Godot Engine
+- GDScript
+- 2D Game Mechanics
+- Game Prototyping
+- Player Movement & Physics
 
-![Godot](https://img.shields.io/badge/Godot_4-478CBF?style=flat-square&logo=godot-engine&logoColor=white)
-![GDScript](https://img.shields.io/badge/GDScript-2d2d2d?style=flat-square&logo=godot-engine&logoColor=white)
-![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+</td>
+<td width="50%">
 
----
+### 🎨 Game Art
 
-### Proyek
+- Pixel Art
+- 16×16 Sprites
+- Tileset Design
+- Character Design
+- Basic Animation
 
-Repo yang sedang saya kerjakan dan pelajari ada di [github.com/Hendrikojoe?tab=repositories](https://github.com/Hendrikojoe?tab=repositories). Sebagian besar masih berupa latihan dan prototype kecil — belum ada yang siap rilis.
+</td>
+</tr>
+</table>
 
----
+## `04 / LEARNING ROADMAP`
 
-### 2026
+My current learning priorities:
 
-- [ ] Selesaikan satu game pendek yang bisa dimainkan dari awal sampai akhir
-- [ ] Kumpulkan minimal 20 aset pixel art
-- [ ] Coba satu engine lain (Unity atau Unreal)
-- [ ] Publikasikan satu game ke itch.io
+| Technology | Status |
+|:---|:---|
+| Godot Engine | 🟢 Main Focus |
+| GDScript | 🟢 Learning |
+| Pixel Art | 🟢 Practicing |
+| Unity Engine | ⚪ Planned |
+| Unreal Engine | ⚪ Planned |
+| GameMaker | ⚪ Planned |
 
----
+## `05 / GITHUB STATISTICS`
 
-Kalau ingin berdiskusi soal Godot, pixel art, atau sekadar bertukar referensi game indie, bisa hubungi saya lewat [GitHub Issues](https://github.com/Hendrikojoe) atau email di profil.
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Hendrikojoe&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" />
+
+<img height="165" src="https://github-readme-streak-stats.demolab.com?user=Hendrikojoe&theme=transparent&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" />
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hendrikojoe&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" />
+
+</div>
+
+## `06 / 2026 OBJECTIVES`
+
+- [ ] Develop and finish my first playable game.
+- [ ] Publish a game project on itch.io.
+- [ ] Create and share original pixel art assets.
+- [ ] Improve my understanding of game mechanics and architecture.
+- [ ] Explore Unity and Unreal Engine.
+- [ ] Build a collection of personal game development projects.
+
+## `07 / BEYOND THE CODE`
+
+When I'm not coding, I enjoy experimenting with pixel art, exploring indie games, and finding inspiration from game characters and visual styles.
+
+I believe every small prototype is an opportunity to learn something new.
+
+<div align="center">
+
+<br/>
+
+### `Thanks for visiting my profile!`
+
+*Keep creating. Keep experimenting. Keep playing.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0759DC,100:071A36&height=110&section=footer" width="100%" />
+
+</div>
