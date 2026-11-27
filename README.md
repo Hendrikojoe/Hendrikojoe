@@ -1,67 +1,47 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=220&section=header&text=Hendriko%20Kristian%20Saputra&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Game%20Developer%20%7C%20Godot%20Learner%20%7C%20Pixel%20Artist&descAlignY=55" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=180&section=header&text=Hendriko%20Kristian%20Saputra&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Game%20Developer%20in%20Training&descAlignY=60" />
 </p>
 
-# 👋 Hi, I'm Hendriko Kristian Saputra
-
-🎮 Aspiring Game Developer
-🧠 Currently learning Godot Engine
-🎨 Practicing Pixel Art
-🚀 Interested in learning multiple Game Engines
-💻 Software Engineering Student (RPL)
+Halo. Saya Hendriko, siswa RPL yang sedang belajar membuat game. Fokus sekarang di Godot Engine dan pixel art, dengan rencana mencoba engine lain setelah dasar-dasarnya kuat.
 
 ---
 
-## 🚀 About Me
+### Sekarang
 
-* 🎯 Goal: Become a Game Developer
-* 🌱 Currently learning: Godot & GDScript
-* 🎮 Want to learn other game engines (Unity, Unreal, etc.)
-* 🎨 Learning Pixel Art for game assets
-* 🕹 Interested in Indie Game Development
-* ⚡ Building small game prototypes
+- **Engine**: Godot 4 + GDScript
+- **Seni**: Pixel art untuk aset game (karakter, tileset)
+- **Target terdekat**: menyelesaikan satu prototype game yang bisa dimainkan
 
----
+### Berikutnya
 
-## 🛠 Tech & Tools
-
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge\&logo=godot-engine\&logoColor=white)
-![GDScript](https://img.shields.io/badge/GDScript-2d2d2d?style=for-the-badge\&logo=godot-engine\&logoColor=white)
-![PixelArt](https://img.shields.io/badge/Pixel%20Art-ff69b4?style=for-the-badge)
+- Unity dan Unreal Engine setelah Godot terasa nyaman
+- Animasi pixel art
+- Publikasi ke itch.io
 
 ---
 
-## 🎮 Learning Roadmap
+### Tools
 
-* 🎯 Godot Engine (Main Focus)
-* 🔜 Unity Engine
-* 🔜 Unreal Engine
-* 🔜 GameMaker
-* 🔜 Pixel Art Animation
-
----
-
-## 📊 GitHub Stats
-
-![Hendriko's GitHub stats](https://github-readme-stats.vercel.app/api?username=Hendrikojoe\&show_icons=true\&theme=tokyonight)
+![Godot](https://img.shields.io/badge/Godot_4-478CBF?style=flat-square&logo=godot-engine&logoColor=white)
+![GDScript](https://img.shields.io/badge/GDScript-2d2d2d?style=flat-square&logo=godot-engine&logoColor=white)
+![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-## 🔥 Streak Stats
+### Proyek
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Hendrikojoe\&theme=tokyonight)
-
----
-
-## 🎯 2026 Goals
-
-* 🎮 Create first playable game
-* 🎨 Upload pixel art assets
-* 🧠 Learn multiple game engines
-* 🚀 Publish game to itch.io
+Repo yang sedang saya kerjakan dan pelajari ada di [github.com/Hendrikojoe?tab=repositories](https://github.com/Hendrikojoe?tab=repositories). Sebagian besar masih berupa latihan dan prototype kecil — belum ada yang siap rilis.
 
 ---
 
-## 🎨 Fun Fact
+### 2026
 
-I enjoy making games, learning game engines, and drawing pixel characters.
+- [ ] Selesaikan satu game pendek yang bisa dimainkan dari awal sampai akhir
+- [ ] Kumpulkan minimal 20 aset pixel art
+- [ ] Coba satu engine lain (Unity atau Unreal)
+- [ ] Publikasikan satu game ke itch.io
+
+---
+
+Kalau ingin berdiskusi soal Godot, pixel art, atau sekadar bertukar referensi game indie, bisa hubungi saya lewat [GitHub Issues](https://github.com/Hendrikojoe) atau email di profil.
